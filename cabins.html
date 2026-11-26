@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore sleeper train cabins on Nocturne. Choose from reclining seats, two-berth compartments, and private single cabins.">
+  <title>Nocturne | Cabins & Berths</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="cabins.css">
+</head>
+<body>
+  <div class="service-strip">
+    <div class="strip-inner">
+      <p><span class="strip-dot" aria-hidden="true"></span> Winter timetable is out</p>
+      <a href="routes.html">See the routes</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Nocturne, home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">NOCTURNE</span>
+        <span class="brand-sub">night rail</span>
+      </a>
+
+      <!-- Student pages: routes.html, cabins.html, dining.html, journal.html, gallery.html, about.html, contact.html -->
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a class="nav-link" href="routes.html">Routes <span class="soon">soon</span></a>
+        <a class="nav-link" href="cabins.html">Cabins</a>
+        <a class="nav-link" href="dining.html">Dining <span class="soon">soon</span></a>
+        <a class="nav-link" href="journal.html">Journal <span class="soon">soon</span></a>
+        <a class="nav-link" href="gallery.html">Gallery <span class="soon">soon</span></a>
+        <a class="nav-link" href="about.html">About <span class="soon">soon</span></a>
+        <a class="nav-link" href="contact.html">Contact <span class="soon">soon</span></a>
+      </nav>
+
+      <a class="header-cta" href="contact.html">Reserve a berth <span class="soon">soon</span></a>
+
+      <details class="mobile-nav">
+        <summary aria-label="Open navigation menu">
+          <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="menu-label">Menu</span>
+        </summary>
+        <div class="mobile-menu">
+          <a href="routes.html">Routes <span class="soon">soon</span></a>
+          <a href="cabins.html">Cabins</a>
+          <a href="dining.html">Dining <span class="soon">soon</span></a>
+          <a href="journal.html">Journal <span class="soon">soon</span></a>
+          <a href="gallery.html">Gallery <span class="soon">soon</span></a>
+          <a href="about.html">About <span class="soon">soon</span></a>
+          <a href="contact.html">Contact <span class="soon">soon</span></a>
+        </div>
+      </details>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section 1 & 2: Opening hero with Syne headline, intro copy, and CSS-only window scene -->
+    <section class="cabins-hero">
+      <div class="cabins-hero-inner">
+        <div class="cabins-hero-copy">
+          <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span> On board</p>
+          <h1>A room that moves.</h1>
+          <p class="section-lede">Fall asleep in one city and wake up in another. When you travel by night, distance is covered while you rest, without airport queues or lost daylight.</p>
+        </div>
+
+        <div class="window-scene" aria-label="Illustration of night train window">
+          <div class="window-frame">
+            <div class="window-sky">
+              <i class="star star-a"></i>
+              <i class="star star-b"></i>
+              <i class="star star-c"></i>
+              <i class="star star-d"></i>
+              <i class="star star-e"></i>
+              <i class="moon"></i>
+            </div>
+            <div class="window-sill"></div>
+          </div>
+          <p class="window-caption">View from an upper berth, illustrated</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Three distinct cabin choices, with two-berth compartment most prominent -->
+    <section class="cabin-options" id="berths">
+      <div class="cabin-options-inner">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Accommodations</p>
+            <h2>Three ways to spend the night.</h2>
+          </div>
+        </div>
+
+        <div class="cabin-options-grid">
+          <!-- Choice 1: Reclining seat -->
+          <article class="cabin-card">
+            <div class="cabin-card-head">
+              <p class="cabin-tier-tag">Economy class</p>
+              <h3>Reclining Seat</h3>
+            </div>
+            <p class="cabin-fit">Suited for night owls and shorter journeys where you need simple rest without full bedding.</p>
+            <dl class="berth-specs">
+              <div><dt>Bed</dt><dd>High-angle reclining seat</dd></div>
+              <div><dt>Table</dt><dd>Drop-down seatback tray</dd></div>
+              <div><dt>Luggage</dt><dd>Overhead rack &amp; underseat</dd></div>
+            </dl>
+            <div class="cabin-price-box">
+              <span class="cabin-price-label">Supplement</span>
+              <span class="cabin-price-val">&euro;0</span>
+            </div>
+          </article>
+
+          <!-- Choice 2: Two-berth compartment (Prominent) -->
+          <article class="cabin-card cabin-card-featured">
+            <div class="cabin-card-head">
+              <div class="cabin-tier-tag">
+                <span>Standard sleeper</span>
+                <span class="featured-badge">Most popular</span>
+              </div>
+              <h3>Two-Berth Compartment</h3>
+            </div>
+            <p class="cabin-fit">Suited for pairs, companions, or solo riders happy to share. The standard choice for most journeys.</p>
+            <dl class="berth-specs">
+              <div><dt>Bed</dt><dd>Two stacked bunks with mattresses</dd></div>
+              <div><dt>Table</dt><dd>Fixed window table</dd></div>
+              <div><dt>Luggage</dt><dd>Dedicated under-bed alcove</dd></div>
+            </dl>
+            <div class="cabin-price-box">
+              <span class="cabin-price-label">Supplement</span>
+              <span class="cabin-price-val">+&euro;45</span>
+            </div>
+          </article>
+
+          <!-- Choice 3: Private single cabin -->
+          <article class="cabin-card">
+            <div class="cabin-card-head">
+              <p class="cabin-tier-tag">First class</p>
+              <h3>Private Single Cabin</h3>
+            </div>
+            <p class="cabin-fit">Suited for solitary travellers who want complete quiet, uninterrupted work, and their own locked door.</p>
+            <dl class="berth-specs">
+              <div><dt>Bed</dt><dd>Single lower berth with premium linen</dd></div>
+              <div><dt>Table</dt><dd>Full fold-out walnut work desk</dd></div>
+              <div><dt>Luggage</dt><dd>Private wardrobe &amp; rack</dd></div>
+            </dl>
+            <div class="cabin-price-box">
+              <span class="cabin-price-label">Supplement</span>
+              <span class="cabin-price-val">+&euro;95</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Semantic comparison table -->
+    <section class="comparison-section">
+      <div class="comparison-inner">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Direct comparison</p>
+            <h2>Berth specifications side by side.</h2>
+          </div>
+        </div>
+
+        <div class="table-wrapper">
+          <table class="spec-table">
+            <caption>Detailed comparison of Nocturne cabin amenities, space, and supplements</caption>
+            <thead>
+              <tr>
+                <th scope="col">Feature</th>
+                <th scope="col">Reclining Seat</th>
+                <th scope="col" class="col-featured">Two-Berth Compartment</th>
+                <th scope="col">Private Single Cabin</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Ideal for</th>
+                <td>Shorter runs and budget trips</td>
+                <td class="col-featured">Pairs and regular overnight runs</td>
+                <td>Solitary travel and quiet work</td>
+              </tr>
+              <tr>
+                <th scope="row">Bed type</th>
+                <td>45-degree contoured recliner</td>
+                <td class="col-featured">Twin tiered bunks with foam mattress</td>
+                <td>Individual flat bed with duvet</td>
+              </tr>
+              <tr>
+                <th scope="row">Table space</th>
+                <td>Seatback tray table</td>
+                <td class="col-featured">Central window ledge table</td>
+                <td>Folding wooden writing desk</td>
+              </tr>
+              <tr>
+                <th scope="row">Luggage space</th>
+                <td>1 overhead bag plus backpack</td>
+                <td class="col-featured">2 large suitcases under lower berth</td>
+                <td>Dedicated wardrobe and rack space</td>
+              </tr>
+              <tr>
+                <th scope="row">Door security</th>
+                <td>Open carriage access</td>
+                <td class="col-featured">Internal privacy latch and keycard</td>
+                <td>Private electronic lock</td>
+              </tr>
+              <tr>
+                <th scope="row">Price supplement</th>
+                <td>Included in base fare</td>
+                <td class="col-featured">+&euro;45 per person</td>
+                <td>+&euro;95 per person</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Included in every berth -->
+    <section class="inclusions-section">
+      <div class="inclusions-inner">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Standard amenities</p>
+            <h2>Included in every berth.</h2>
+          </div>
+        </div>
+
+        <div class="inclusions-grid">
+          <article class="inclusion-card">
+            <span class="inclusion-num">01</span>
+            <h3>Fresh bed linens</h3>
+            <p>Clean sheets, a warm duvet, and a feather pillow prepared before boarding.</p>
+          </article>
+          <article class="inclusion-card">
+            <span class="inclusion-num">02</span>
+            <h3>Wake-up coffee</h3>
+            <p>Fresh filter coffee or breakfast tea brought to your door at your chosen hour.</p>
+          </article>
+          <article class="inclusion-card">
+            <span class="inclusion-num">03</span>
+            <h3>Reading lamp</h3>
+            <p>A focused bedside warm light so you can read without disturbing others.</p>
+          </article>
+          <article class="inclusion-card">
+            <span class="inclusion-num">04</span>
+            <h3>Power sockets</h3>
+            <p>Standard European 230V plugs and USB charging ports beside each bed.</p>
+          </article>
+          <article class="inclusion-card">
+            <span class="inclusion-num">05</span>
+            <h3>Lockable door</h3>
+            <p>Secure latch and card lock operable only from inside while you sleep.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Before you board -->
+    <section class="boarding-tips">
+      <div class="boarding-tips-inner">
+        <div class="tips-head">
+          <p class="eyebrow">Preparation</p>
+          <h2>Before you board.</h2>
+          <p class="section-lede">A few simple preparations make the transition to night rail seamless.</p>
+        </div>
+        <div class="tips-list">
+          <article class="tip-item">
+            <p class="tip-label">Footwear</p>
+            <h3>Pack slip-on slippers</h3>
+            <p>Moving between your compartment, the corridor, and the washroom is much simpler in soft slippers than heavy boots.</p>
+          </article>
+          <article class="tip-item">
+            <p class="tip-label">Check-in</p>
+            <h3>Have your ticket ready</h3>
+            <p>Carriage stewards inspect digital or printed tickets directly on the platform twenty minutes before departure.</p>
+          </article>
+          <article class="tip-item">
+            <p class="tip-label">Luggage</p>
+            <h3>Keep night essentials handy</h3>
+            <p>Pack a small wash bag and electronics at the top of your case so you do not need to unpack large bags inside the berth.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Closing CTA to dining.html -->
+    <section class="cta-band">
+      <div class="cta-inner">
+        <div>
+          <p class="eyebrow">Dining car</p>
+          <h2>A hot supper before turning in.</h2>
+        </div>
+        <a class="btn btn-brass" href="dining.html">See what is served on board</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <p class="footer-wordmark">NOCTURNE</p>
+        <p>Sleeper trains for people who like the journey better than the arrival.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="routes.html">Routes <span class="soon">soon</span></a></li>
+          <li><a href="cabins.html">Cabins</a></li>
+          <li><a href="dining.html">Dining <span class="soon">soon</span></a></li>
+          <li><a href="gallery.html">Gallery <span class="soon">soon</span></a></li>
+          <li><a href="about.html">About <span class="soon">soon</span></a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="mailto:hello@nocturne.example">hello@nocturne.example</a></li>
+          <li><a href="contact.html">Reserve a berth <span class="soon">soon</span></a></li>
+          <li>London, United Kingdom</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Nocturne Rail. A demo project.</span>
+      <span>Built for a Git practice exercise.</span>
+    </div>
+  </footer>
+</body>
+</html>
